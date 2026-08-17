@@ -1,0 +1,75 @@
+[env]
+TERM = "xterm-256color"
+
+[colors]
+draw_bold_text_with_bright_colors = false
+
+[colors.bright]
+black = "#666666"
+blue = "#3b8eea"
+cyan = "#29b8db"
+green = "#23d18b"
+magenta = "#d670d6"
+red = "#f14c4c"
+white = "#e5e5e5"
+yellow = "#f5f543"
+
+[colors.normal]
+black = "#000000"
+blue = "#2472c8"
+cyan = "#11a8cd"
+green = "#0dbc79"
+magenta = "#bc3fbc"
+red = "#cd3131"
+white = "#e5e5e5"
+yellow = "#e5e510"
+
+[colors.primary]
+background = "#1e1e1e"
+foreground = "#cccccc"
+
+[colors.selection]
+background = "#565656"
+text = "CellForeground"
+
+[font]
+size = 10.5
+
+[font.bold]
+# family = "JetBrainsMonoNerdFont"
+family = "terminal-font"
+
+[font.bold_italic]
+# family = "JetBrainsMonoNerdFont"
+family = "terminal-font"
+
+[font.italic]
+# family = "JetBrainsMonoNerdFont"
+family = "terminal-font"
+
+[font.normal]
+# family = "FiraMonoNerdFont"
+# family = "JetBrainsMonoNerdFont"
+family = "terminal-font"
+
+[terminal.shell]
+args = ["-l", "-c", "tmux"]
+program = "/bin/zsh"
+
+[general]
+import = [
+  # uncomment the flavour you want below:
+  # "~/.config/alacritty/catppuccin-latte.toml"
+  # "~/.config/alacritty/catppuccin-frappe.toml"
+  # "~/.config/alacritty/catppuccin-macchiato.toml"
+  "~/.config/alacritty/catppuccin-mocha.toml",
+]
+
+[window]
+opacity = 1.0
+
+[window.dimensions]
+columns = 160
+lines = 85
+
+[terminal]

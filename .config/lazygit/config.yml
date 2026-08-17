@@ -1,0 +1,9 @@
+git:
+  paging:
+    pager: "delta --dark --paging=never"
+customCommands:
+  - key: '<c-t>'
+    context: 'files'
+    command: "git diff --no-textconv -- {{.SelectedFile.Name}} | less -R"
+    description: 'Show raw diff (with timestamps)'
+    output: terminal
