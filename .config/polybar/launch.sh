@@ -1,0 +1,1 @@
+launch_polybar_1.sh
