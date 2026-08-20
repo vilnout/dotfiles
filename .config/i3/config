@@ -1,0 +1,18 @@
+# i3 config file (v4)
+#
+# Please see https://i3wm.org/docs/userguide.html for a complete reference!
+
+# add volume config
+include ~/.config/i3/plugin_configs/i3volume-pulseaudio.conf
+
+# For autostarting programs
+include ~/.config/i3/configs/autostart.conf
+
+# Window styling and decorations
+include ~/.config/i3/configs/decoration.conf
+
+# General configs
+include ~/.config/i3/configs/general.conf
+
+# Keybindings
+include ~/.config/i3/configs/keybinds.conf
